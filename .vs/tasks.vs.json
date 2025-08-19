@@ -1,0 +1,10 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "task-DA2419_Application_VS19",
+      "appliesTo": "/",
+      "type": "launch"
+    }
+  ]
+}

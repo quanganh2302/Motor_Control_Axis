@@ -1,0 +1,57 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="DA2419_Application_VS19.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Origin" Type="System.String" Scope="User">
+      <Value Profile="(Default)">100</Value>
+    </Setting>
+    <Setting Name="Up" Type="System.String" Scope="User">
+      <Value Profile="(Default)">103</Value>
+    </Setting>
+    <Setting Name="UpHight" Type="System.String" Scope="User">
+      <Value Profile="(Default)">102</Value>
+    </Setting>
+    <Setting Name="Down" Type="System.String" Scope="User">
+      <Value Profile="(Default)">105</Value>
+    </Setting>
+    <Setting Name="DownHight" Type="System.String" Scope="User">
+      <Value Profile="(Default)">104</Value>
+    </Setting>
+    <Setting Name="RunTch" Type="System.String" Scope="User">
+      <Value Profile="(Default)">207</Value>
+    </Setting>
+    <Setting Name="TchPosLow" Type="System.String" Scope="User">
+      <Value Profile="(Default)">8040</Value>
+    </Setting>
+    <Setting Name="TchPosHight" Type="System.String" Scope="User">
+      <Value Profile="(Default)">8041</Value>
+    </Setting>
+    <Setting Name="secondePassword" Type="System.String" Scope="User">
+      <Value Profile="(Default)">113-117-97-110-103-97-110-104-100-101-112-116-114-97-105</Value>
+    </Setting>
+    <Setting Name="DistanceLimit" Type="System.String" Scope="User">
+      <Value Profile="(Default)">155</Value>
+    </Setting>
+    <Setting Name="ThreadPitch" Type="System.String" Scope="User">
+      <Value Profile="(Default)">3</Value>
+    </Setting>
+    <Setting Name="PulPerRevolution" Type="System.String" Scope="User">
+      <Value Profile="(Default)">3600</Value>
+    </Setting>
+    <Setting Name="MinSpeed" Type="System.String" Scope="User">
+      <Value Profile="(Default)">2</Value>
+    </Setting>
+    <Setting Name="MaxSpeed" Type="System.String" Scope="User">
+      <Value Profile="(Default)">10</Value>
+    </Setting>
+    <Setting Name="Stop" Type="System.String" Scope="User">
+      <Value Profile="(Default)">208</Value>
+    </Setting>
+    <Setting Name="VKX" Type="System.String" Scope="User">
+      <Value Profile="(Default)">200</Value>
+    </Setting>
+    <Setting Name="SWIR" Type="System.String" Scope="User">
+      <Value Profile="(Default)">201</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

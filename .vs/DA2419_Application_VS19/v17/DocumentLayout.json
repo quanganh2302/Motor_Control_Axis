@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{252B449F-B49B-4701-912A-87E073FDAA98}|DA2419_Application_VS19\\DA2419_Application_VS19.csproj|d:\\dynamic\\1. work\\1. 1_axis\\da2419_demo_version\\da2419_application_vs19\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{252B449F-B49B-4701-912A-87E073FDAA98}|DA2419_Application_VS19\\DA2419_Application_VS19.csproj|solutionrelative:da2419_application_vs19\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{252B449F-B49B-4701-912A-87E073FDAA98}|DA2419_Application_VS19\\DA2419_Application_VS19.csproj|D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\da2419_application_vs19\\component\\inputvalid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{252B449F-B49B-4701-912A-87E073FDAA98}|DA2419_Application_VS19\\DA2419_Application_VS19.csproj|solutionrelative:da2419_application_vs19\\component\\inputvalid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{252B449F-B49B-4701-912A-87E073FDAA98}|DA2419_Application_VS19\\DA2419_Application_VS19.csproj|D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\da2419_application_vs19\\component\\actionbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{252B449F-B49B-4701-912A-87E073FDAA98}|DA2419_Application_VS19\\DA2419_Application_VS19.csproj|solutionrelative:da2419_application_vs19\\component\\actionbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{252B449F-B49B-4701-912A-87E073FDAA98}|DA2419_Application_VS19\\DA2419_Application_VS19.csproj|D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\da2419_application_vs19\\component\\activebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{252B449F-B49B-4701-912A-87E073FDAA98}|DA2419_Application_VS19\\DA2419_Application_VS19.csproj|solutionrelative:da2419_application_vs19\\component\\activebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 412,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\DA2419_Application_VS19\\Form1.cs",
+              "RelativeDocumentMoniker": "DA2419_Application_VS19\\Form1.cs",
+              "ToolTip": "D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\DA2419_Application_VS19\\Form1.cs",
+              "RelativeToolTip": "DA2419_Application_VS19\\Form1.cs",
+              "ViewState": "AgIAAGkCAAAAAAAAAABBwGoCAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T06:51:50.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InputValid.cs",
+              "DocumentMoniker": "D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\DA2419_Application_VS19\\Component\\InputValid.cs",
+              "RelativeDocumentMoniker": "DA2419_Application_VS19\\Component\\InputValid.cs",
+              "ToolTip": "D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\DA2419_Application_VS19\\Component\\InputValid.cs",
+              "RelativeToolTip": "DA2419_Application_VS19\\Component\\InputValid.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T06:48:36.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ActionButton.cs",
+              "DocumentMoniker": "D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\DA2419_Application_VS19\\Component\\ActionButton.cs",
+              "RelativeDocumentMoniker": "DA2419_Application_VS19\\Component\\ActionButton.cs",
+              "ToolTip": "D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\DA2419_Application_VS19\\Component\\ActionButton.cs",
+              "RelativeToolTip": "DA2419_Application_VS19\\Component\\ActionButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T06:48:17.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ActiveButton.cs",
+              "DocumentMoniker": "D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\DA2419_Application_VS19\\Component\\ActiveButton.cs",
+              "RelativeDocumentMoniker": "DA2419_Application_VS19\\Component\\ActiveButton.cs",
+              "ToolTip": "D:\\Dynamic\\1. Work\\1. 1_Axis\\DA2419_demo_version\\DA2419_Application_VS19\\Component\\ActiveButton.cs",
+              "RelativeToolTip": "DA2419_Application_VS19\\Component\\ActiveButton.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T06:47:44.305Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
